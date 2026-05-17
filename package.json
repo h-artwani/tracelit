@@ -1,0 +1,14 @@
+{
+  "name": "tracelit",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "dashboard",
+    "sdk"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=dashboard",
+    "build": "npm run build --workspace=sdk && npm run build --workspace=dashboard",
+    "install:all": "npm install"
+  }
+}

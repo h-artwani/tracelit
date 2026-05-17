@@ -1,0 +1,16 @@
+{
+  "name": "tracelit-sdk",
+  "version": "0.1.0",
+  "description": "TraceLit AI agent observability SDK",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
